@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# ChromaDB data (don't commit the database itself)
+knowledge_base/
+*.db
+chroma_data/
+
+# Sensitive data
+documents/
+*.txt
+*.md
+!examples/*.txt
+!README.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
